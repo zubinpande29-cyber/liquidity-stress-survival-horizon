@@ -1,0 +1,10 @@
+Indicator,Amber trigger,Red trigger,Owner,Thresholds
+Wholesale funding rollover rate (7d),<90%,<70%,Treasury daily,"illustrative, not calibrated"
+Retail less-stable deposit net outflow (5d),>1.5% of segment,>4%,Deposit ops,"illustrative, not calibrated"
+Non-operational corporate deposit outflow (3d),>5%,>15%,Deposit ops,"illustrative, not calibrated"
+Unsecured funding spread vs peers (5y CDS / bond),+50bp,+150bp,Market data,"illustrative, not calibrated"
+Rating outlook change / trigger proximity,Negative outlook,Downgrade,Risk,"illustrative, not calibrated"
+Derivatives VM/IM calls vs 10d avg,>2x,>5x,Collateral mgmt,"illustrative, not calibrated"
+Undrawn commitment utilisation,>+2pp in 1w,>+5pp,Credit ops,"illustrative, not calibrated"
+HQLA haircut change / L2 market bid-ask,>+5pp,>+15pp,Treasury,"illustrative, not calibrated"
+Internal 30d survival horizon (stress model),<90d,<45d,ALM,"illustrative, not calibrated"

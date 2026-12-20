@@ -1,0 +1,13 @@
+scenario,severity,survival_days,min_headroom
+idiosyncratic,0.5,364,5493.0
+idiosyncratic,1.0,364,354.0
+idiosyncratic,1.5,13,-6094.0
+idiosyncratic,2.0,8,-11687.0
+market_wide,0.5,364,6238.0
+market_wide,1.0,364,6001.0
+market_wide,1.5,364,4345.0
+market_wide,2.0,364,875.0
+combined,0.5,364,4735.0
+combined,1.0,15,-5371.0
+combined,1.5,7,-13351.0
+combined,2.0,3,-19147.0

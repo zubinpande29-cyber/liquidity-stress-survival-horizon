@@ -1,0 +1,65 @@
+{
+ "baseline": {
+  "survival_horizon_days": 364,
+  "min_headroom": 6474.413832849268,
+  "gap_day30": 1531.6392953261134,
+  "gap_day90": 5227.284776409741,
+  "buffer_full": 12070.0,
+  "lcr": {
+   "hqla": 8070.0,
+   "outflows_30d": -0.0,
+   "inflows_30d": 1531.639295326113,
+   "net_outflows": 0.0,
+   "lcr": Infinity
+  }
+ },
+ "idiosyncratic": {
+  "survival_horizon_days": 364,
+  "min_headroom": 354.4158916230008,
+  "gap_day30": -11028.05810020791,
+  "gap_day90": -11069.140269127722,
+  "buffer_full": 12070.0,
+  "lcr": {
+   "hqla": 8070.0,
+   "outflows_30d": 12215.491970460618,
+   "inflows_30d": 1187.4338702527089,
+   "net_outflows": 11028.058100207909,
+   "lcr": 0.7317698117538807
+  }
+ },
+ "market_wide": {
+  "survival_horizon_days": 364,
+  "min_headroom": 6001.104170161399,
+  "gap_day30": -3635.3662347796976,
+  "gap_day90": -2005.60933707967,
+  "buffer_full": 11225.0,
+  "lcr": {
+   "hqla": 7725.0,
+   "outflows_30d": 4822.800105032406,
+   "inflows_30d": 1187.4338702527089,
+   "net_outflows": 3635.3662347796967,
+   "lcr": 2.124957844988109
+  }
+ },
+ "combined": {
+  "survival_horizon_days": 15,
+  "min_headroom": -5371.360680060399,
+  "gap_day30": -14959.458468178074,
+  "gap_day90": -16440.731781202452,
+  "buffer_full": 11225.0,
+  "lcr": {
+   "hqla": 7725.0,
+   "outflows_30d": 15940.369083386742,
+   "inflows_30d": 980.9106152086663,
+   "net_outflows": 14959.458468178076,
+   "lcr": 0.516395698175352
+  }
+ },
+ "reverse_stress_multiplier_SH_lt_30d": {
+  "idiosyncratic": 1.1235129316817112,
+  "market_wide": 3.316872883378519,
+  "combined": 0.6871624505692587
+ },
+ "buffer_raw_mv": 13500.0,
+ "cfp_capacity_mv": 8500.0
+}
